@@ -1,5 +1,5 @@
 Loop
-#for i in range(100):
+for i in range(100):
 #    print("Hello")
 
 #For loop with break
