@@ -11,7 +11,7 @@ for number in range(5):
 #    print(number)
 
 range(start, stop)
-#for number in range(1, 6):
+for number in range(1, 6):
 #    print(number)
 
 #range(start, stop, step)
