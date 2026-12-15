@@ -4,7 +4,7 @@ for i in range(100):
 
 For loop with break
 for number in [1, 2, 3, 4, 5]:
-#    print(number)
+    print(number)
 
 #Range
 #for number in range(5):
